@@ -20,7 +20,7 @@
     </header>
 
     <main>
-        <form action="review.html" method="get">
+        <form action="review.html" method="get" class="sheet">
             <label for="product">Product Name<br></label>
             <select name="product" id="product" required>
                 <option value="" disabled selected>Select a Product</option>
@@ -44,10 +44,10 @@
                 <input type="radio" name="stars" id="star-e" value="1" required/>
                 <label for="star-e"></label>
             </div>
-
-            <label for="date">Date of Installation</label>
-            <input type="date" name="date" id="date" required>
-            
+            <div class="date-all">
+                <label for="date">Date of Installation<br></label>
+                <input type="date" name="date" id="date" required>
+            </div>
 
             <legend>Which features did you find useful in the product? (Select all that apply)</legend>
             
@@ -64,10 +64,10 @@
                 <input type="checkbox" name="design" id="design" value="Design">
                 <label for="design">Design</label><br><br>
             </div>
-
-            <label for="review">Write a Review (Optional)</label>
-            <textarea name="review" id="review"></textarea>
-
+            <div class="box">
+                <label for="review">Write a Review (Optional)</label>
+                <textarea name="review" id="review"></textarea>
+            </div>
             <label for="name">Your Name (Optional)</label>
             <input type="text" name="name" id="name">
             

@@ -1,30 +1,60 @@
 * {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
 body {
-    font-family: "Roborgb(248, 232, 185)ns-serif";
-    background-color: #fffef9;
+  font-family: "Roborgb(248, 232, 185)ns-serif";
+  background-color: #fffef9;
 }
 
 header {
-    background-color: #03285f;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 1rem;
-    border: 1px solid rgb(0 0 0 / 10%);
-    font-size: 2rem;
-    color: aliceblue;
-    margin-bottom: 1rem;
-}
-
-form{
+  background-color: #03285f;
   display: flex;
   justify-content: center;
+  align-items: center;
+  padding: 1rem;
+  border: 1px solid rgb(0 0 0 / 10%);
+  font-size: 2rem;
+  color: rgba(255, 255, 255, 0.747);
+  margin-bottom: 1rem;
+}
+
+form {
+  background-color: rgba(255, 253, 253, 0.863);
   display: grid;
+  gap: 1rem;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 1.5rem;
+  border: 2px solid #03285f;
+}
+
+form legend, form label{
+  font-size: 28px;
+}
+
+.date-all input, select option{
+  font-size: 18px;
+  size: 2cap;
+}
+
+.boxes label{
+  font-size: 20px;
+}
+
+.box textarea {
+    width: 100%;
+    min-height: 7rem;
+    padding: 0.5rem;
+    resize: vertical;
+}
+
+.box {
+    display: grid;
+    gap: 1rem;
+    margin-bottom: 1rem;
 }
 
 
